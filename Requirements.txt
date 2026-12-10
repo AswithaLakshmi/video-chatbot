@@ -6,7 +6,7 @@ watchdog>=4.0.0
 # ---------- Audio download & processing ----------
 yt-dlp>=2024.10.0
 pydub>=0.25.1
- ffmpeg-python>=0.2.0
+ffmpeg-python>=0.2.0
 # NOTE: FFmpeg must also be installed on the system (not a pip package)
 
 # ---------- Transcription (local Whisper) ----------
@@ -41,4 +41,4 @@ fpdf2>=2.8.0
 python-dotenv>=1.0.1
 numpy>=1.26.0
 tqdm>=4.66.0
-requests>=2.34.0
+requests>=2.32.0
